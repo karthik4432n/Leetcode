@@ -7,6 +7,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/karthik4432n/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/karthik4432n/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/karthik4432n/Leetcode/tree/main/0015-3sum/) | Medium |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -49,8 +50,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/karthik4432n/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0015-3sum](https://github.com/karthik4432n/Leetcode/tree/main/0015-3sum/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/karthik4432n/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0015-3sum](https://github.com/karthik4432n/Leetcode/tree/main/0015-3sum/) | Medium |
 <!---LeetCode Topics End-->
