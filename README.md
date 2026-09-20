@@ -15,6 +15,7 @@
 | [0048-rotate-image](https://github.com/karthik4432n/Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0053-maximum-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/karthik4432n/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [0066-plus-one](https://github.com/karthik4432n/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -44,6 +45,7 @@
 | [0009-palindrome-number](https://github.com/karthik4432n/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/karthik4432n/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/karthik4432n/Leetcode/tree/main/0048-rotate-image/) | Medium |
+| [0066-plus-one](https://github.com/karthik4432n/Leetcode/tree/main/0066-plus-one/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
