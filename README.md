@@ -46,6 +46,7 @@
 | [0013-roman-to-integer](https://github.com/karthik4432n/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/karthik4432n/Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/karthik4432n/Leetcode/tree/main/0066-plus-one/) | Easy |
+| [0067-add-binary](https://github.com/karthik4432n/Leetcode/tree/main/0067-add-binary/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -60,6 +61,7 @@
 | [0022-generate-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/karthik4432n/Leetcode/tree/main/0058-length-of-last-word/) | Easy |
+| [0067-add-binary](https://github.com/karthik4432n/Leetcode/tree/main/0067-add-binary/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -127,4 +129,9 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0054-spiral-matrix](https://github.com/karthik4432n/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [0067-add-binary](https://github.com/karthik4432n/Leetcode/tree/main/0067-add-binary/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0067-add-binary](https://github.com/karthik4432n/Leetcode/tree/main/0067-add-binary/) | Easy |
 <!---LeetCode Topics End-->
