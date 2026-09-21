@@ -18,6 +18,7 @@
 | [0066-plus-one](https://github.com/karthik4432n/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0078-subsets](https://github.com/karthik4432n/Leetcode/tree/main/0078-subsets/) | Medium |
+| [0088-merge-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
@@ -80,6 +81,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/karthik4432n/Leetcode/tree/main/0027-remove-element/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0088-merge-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -88,6 +90,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0015-3sum](https://github.com/karthik4432n/Leetcode/tree/main/0015-3sum/) | Medium |
+| [0088-merge-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
