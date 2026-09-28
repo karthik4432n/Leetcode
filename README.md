@@ -152,6 +152,7 @@
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0191-number-of-1-bits](https://github.com/karthik4432n/Leetcode/tree/main/0191-number-of-1-bits/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -164,6 +165,7 @@
 | [0078-subsets](https://github.com/karthik4432n/Leetcode/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/karthik4432n/Leetcode/tree/main/0136-single-number/) | Easy |
 | [0137-single-number-ii](https://github.com/karthik4432n/Leetcode/tree/main/0137-single-number-ii/) | Medium |
+| [0191-number-of-1-bits](https://github.com/karthik4432n/Leetcode/tree/main/0191-number-of-1-bits/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
 | ------- | ------- |
