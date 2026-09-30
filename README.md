@@ -50,6 +50,7 @@
 | [0128-longest-consecutive-sequence](https://github.com/karthik4432n/Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 | [0205-isomorphic-strings](https://github.com/karthik4432n/Leetcode/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/karthik4432n/Leetcode/tree/main/0242-valid-anagram/) | Easy |
+| [0383-ransom-note](https://github.com/karthik4432n/Leetcode/tree/main/0383-ransom-note/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +94,7 @@
 | [0242-valid-anagram](https://github.com/karthik4432n/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/karthik4432n/Leetcode/tree/main/0344-reverse-string/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
+| [0383-ransom-note](https://github.com/karthik4432n/Leetcode/tree/main/0383-ransom-note/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,4 +266,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/karthik4432n/Leetcode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0383-ransom-note](https://github.com/karthik4432n/Leetcode/tree/main/0383-ransom-note/) | Easy |
 <!---LeetCode Topics End-->
