@@ -316,6 +316,7 @@
 | [0178-rank-scores](https://github.com/karthik4432n/Leetcode/tree/main/0178-rank-scores/) | Medium |
 | [0602-friend-requests-ii-who-has-the-most-friends](https://github.com/karthik4432n/Leetcode/tree/main/0602-friend-requests-ii-who-has-the-most-friends/) | Medium |
 | [0608-tree-node](https://github.com/karthik4432n/Leetcode/tree/main/0608-tree-node/) | Medium |
+| [1204-last-person-to-fit-in-the-bus](https://github.com/karthik4432n/Leetcode/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
