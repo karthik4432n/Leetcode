@@ -132,6 +132,7 @@
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/karthik4432n/Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/karthik4432n/Leetcode/tree/main/1108-defanging-an-ip-address/) | Easy |
+| [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -144,6 +145,7 @@
 | [0904-fruit-into-baskets](https://github.com/karthik4432n/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -220,6 +222,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0374-guess-number-higher-or-lower](https://github.com/karthik4432n/Leetcode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -327,6 +330,7 @@
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/karthik4432n/Leetcode/tree/main/1109-corporate-flight-bookings/) | Medium |
+| [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 ## Number Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
