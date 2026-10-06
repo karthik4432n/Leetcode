@@ -87,6 +87,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/karthik4432n/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
+| [2103-rings-and-rods](https://github.com/karthik4432n/Leetcode/tree/main/2103-rings-and-rods/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -154,6 +155,7 @@
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/karthik4432n/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/karthik4432n/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2103-rings-and-rods](https://github.com/karthik4432n/Leetcode/tree/main/2103-rings-and-rods/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
