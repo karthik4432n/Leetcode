@@ -120,6 +120,7 @@
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/karthik4432n/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/karthik4432n/Leetcode/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/karthik4432n/Leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
+| [2894-divisible-and-non-divisible-sums-difference](https://github.com/karthik4432n/Leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
