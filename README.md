@@ -60,6 +60,7 @@
 | [3809-best-reachable-tower](https://github.com/karthik4432n/Leetcode/tree/main/3809-best-reachable-tower/) | Medium |
 | [3810-minimum-operations-to-reach-target-array](https://github.com/karthik4432n/Leetcode/tree/main/3810-minimum-operations-to-reach-target-array/) | Medium |
 | [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/karthik4432n/Leetcode/tree/main/3818-minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium |
+| [3824-minimum-k-to-reduce-array-within-limit](https://github.com/karthik4432n/Leetcode/tree/main/3824-minimum-k-to-reduce-array-within-limit/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -286,6 +287,7 @@
 | [0374-guess-number-higher-or-lower](https://github.com/karthik4432n/Leetcode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
+| [3824-minimum-k-to-reduce-array-within-limit](https://github.com/karthik4432n/Leetcode/tree/main/3824-minimum-k-to-reduce-array-within-limit/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
