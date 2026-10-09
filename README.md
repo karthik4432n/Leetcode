@@ -63,6 +63,7 @@
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/karthik4432n/Leetcode/tree/main/3824-minimum-k-to-reduce-array-within-limit/) | Medium |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 | [3833-count-dominant-indices](https://github.com/karthik4432n/Leetcode/tree/main/3833-count-dominant-indices/) | Easy |
+| [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,6 +73,7 @@
 | [0682-baseball-game](https://github.com/karthik4432n/Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/karthik4432n/Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 ## Monotonic Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -320,6 +322,7 @@
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
+| [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
