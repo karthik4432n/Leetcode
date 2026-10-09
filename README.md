@@ -64,6 +64,7 @@
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 | [3833-count-dominant-indices](https://github.com/karthik4432n/Leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 | [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -193,6 +194,7 @@
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3803-count-residue-prefixes](https://github.com/karthik4432n/Leetcode/tree/main/3803-count-residue-prefixes/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
+| [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -323,6 +325,7 @@
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
+| [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
