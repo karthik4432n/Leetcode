@@ -62,6 +62,7 @@
 | [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/karthik4432n/Leetcode/tree/main/3818-minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium |
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/karthik4432n/Leetcode/tree/main/3824-minimum-k-to-reduce-array-within-limit/) | Medium |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
+| [3833-count-dominant-indices](https://github.com/karthik4432n/Leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -461,6 +462,7 @@
 | ------- | ------- |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
+| [3833-count-dominant-indices](https://github.com/karthik4432n/Leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
