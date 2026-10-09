@@ -59,6 +59,7 @@
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
 | [3809-best-reachable-tower](https://github.com/karthik4432n/Leetcode/tree/main/3809-best-reachable-tower/) | Medium |
 | [3810-minimum-operations-to-reach-target-array](https://github.com/karthik4432n/Leetcode/tree/main/3810-minimum-operations-to-reach-target-array/) | Medium |
+| [3818-minimum-prefix-removal-to-make-array-strictly-increasing](https://github.com/karthik4432n/Leetcode/tree/main/3818-minimum-prefix-removal-to-make-array-strictly-increasing/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
