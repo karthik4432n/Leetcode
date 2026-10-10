@@ -71,6 +71,7 @@
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3847-find-the-score-difference-in-a-game](https://github.com/karthik4432n/Leetcode/tree/main/3847-find-the-score-difference-in-a-game/) | Medium |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
+| [3861-minimum-capacity-box](https://github.com/karthik4432n/Leetcode/tree/main/3861-minimum-capacity-box/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
