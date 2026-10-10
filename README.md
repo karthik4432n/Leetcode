@@ -157,6 +157,7 @@
 | [3536-maximum-product-of-two-digits](https://github.com/karthik4432n/Leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 | [3848-check-digitorial-permutation](https://github.com/karthik4432n/Leetcode/tree/main/3848-check-digitorial-permutation/) | Medium |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/karthik4432n/Leetcode/tree/main/3857-minimum-cost-to-split-into-ones/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -282,6 +283,7 @@
 | [0152-maximum-product-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0392-is-subsequence](https://github.com/karthik4432n/Leetcode/tree/main/0392-is-subsequence/) | Easy |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
+| [3857-minimum-cost-to-split-into-ones](https://github.com/karthik4432n/Leetcode/tree/main/3857-minimum-cost-to-split-into-ones/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
