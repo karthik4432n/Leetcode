@@ -210,6 +210,7 @@
 | [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
 | [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
+| [3856-trim-trailing-vowels](https://github.com/karthik4432n/Leetcode/tree/main/3856-trim-trailing-vowels/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
