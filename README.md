@@ -68,6 +68,7 @@
 | [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -116,6 +117,7 @@
 | [3810-minimum-operations-to-reach-target-array](https://github.com/karthik4432n/Leetcode/tree/main/3810-minimum-operations-to-reach-target-array/) | Medium |
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -446,6 +448,7 @@
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/karthik4432n/Leetcode/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
+| [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
