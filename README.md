@@ -121,6 +121,7 @@
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
+| [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -208,6 +209,7 @@
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
+| [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -343,6 +345,7 @@
 | [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3847-find-the-score-difference-in-a-game](https://github.com/karthik4432n/Leetcode/tree/main/3847-find-the-score-difference-in-a-game/) | Medium |
+| [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
