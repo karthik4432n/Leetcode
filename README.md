@@ -70,6 +70,7 @@
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3847-find-the-score-difference-in-a-game](https://github.com/karthik4432n/Leetcode/tree/main/3847-find-the-score-difference-in-a-game/) | Medium |
+| [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -119,6 +120,7 @@
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
+| [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -453,6 +455,7 @@
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3848-check-digitorial-permutation](https://github.com/karthik4432n/Leetcode/tree/main/3848-check-digitorial-permutation/) | Medium |
+| [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
