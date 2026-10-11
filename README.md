@@ -219,6 +219,7 @@
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
 | [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
 | [3856-trim-trailing-vowels](https://github.com/karthik4432n/Leetcode/tree/main/3856-trim-trailing-vowels/) | Easy |
+| [3884-first-matching-character-from-both-ends](https://github.com/karthik4432n/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -259,6 +260,7 @@
 | [3794-reverse-string-prefix](https://github.com/karthik4432n/Leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/karthik4432n/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
