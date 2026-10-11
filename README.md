@@ -72,6 +72,7 @@
 | [3847-find-the-score-difference-in-a-game](https://github.com/karthik4432n/Leetcode/tree/main/3847-find-the-score-difference-in-a-game/) | Medium |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 | [3861-minimum-capacity-box](https://github.com/karthik4432n/Leetcode/tree/main/3861-minimum-capacity-box/) | Easy |
+| [3866-first-unique-even-element](https://github.com/karthik4432n/Leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -123,6 +124,7 @@
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
 | [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
+| [3866-first-unique-even-element](https://github.com/karthik4432n/Leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -463,6 +465,7 @@
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
 | [3848-check-digitorial-permutation](https://github.com/karthik4432n/Leetcode/tree/main/3848-check-digitorial-permutation/) | Medium |
 | [3852-smallest-pair-with-different-frequencies](https://github.com/karthik4432n/Leetcode/tree/main/3852-smallest-pair-with-different-frequencies/) | Easy |
+| [3866-first-unique-even-element](https://github.com/karthik4432n/Leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
