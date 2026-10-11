@@ -75,6 +75,7 @@
 | [3866-first-unique-even-element](https://github.com/karthik4432n/Leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
+| [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -340,6 +341,7 @@
 | [0073-set-matrix-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/karthik4432n/Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
+| [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -534,4 +536,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 <!---LeetCode Topics End-->
