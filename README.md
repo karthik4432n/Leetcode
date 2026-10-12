@@ -226,6 +226,7 @@
 | [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
 | [3856-trim-trailing-vowels](https://github.com/karthik4432n/Leetcode/tree/main/3856-trim-trailing-vowels/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/karthik4432n/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3931-check-adjacent-digit-differences](https://github.com/karthik4432n/Leetcode/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
