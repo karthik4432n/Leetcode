@@ -79,6 +79,7 @@
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
+| [3996-even-number-of-knight-moves](https://github.com/karthik4432n/Leetcode/tree/main/3996-even-number-of-knight-moves/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -177,6 +178,7 @@
 | [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/karthik4432n/Leetcode/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
+| [3996-even-number-of-knight-moves](https://github.com/karthik4432n/Leetcode/tree/main/3996-even-number-of-knight-moves/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
