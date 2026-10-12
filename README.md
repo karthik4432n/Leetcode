@@ -132,6 +132,7 @@
 | [3866-first-unique-even-element](https://github.com/karthik4432n/Leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/karthik4432n/Leetcode/tree/main/3890-integers-with-multiple-sum-of-two-cubes/) | Medium |
+| [3941-password-strength](https://github.com/karthik4432n/Leetcode/tree/main/3941-password-strength/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -229,6 +230,7 @@
 | [3856-trim-trailing-vowels](https://github.com/karthik4432n/Leetcode/tree/main/3856-trim-trailing-vowels/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/karthik4432n/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/karthik4432n/Leetcode/tree/main/3931-check-adjacent-digit-differences/) | Easy |
+| [3941-password-strength](https://github.com/karthik4432n/Leetcode/tree/main/3941-password-strength/) | Medium |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
