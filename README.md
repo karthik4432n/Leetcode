@@ -78,6 +78,7 @@
 | [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -174,6 +175,7 @@
 | [3871-count-commas-in-range-ii](https://github.com/karthik4432n/Leetcode/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
 | [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
+| [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
