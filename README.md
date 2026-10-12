@@ -79,6 +79,7 @@
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/karthik4432n/Leetcode/tree/main/3987-minimum-total-cost-to-process-all-elements/) | Medium |
 | [3996-even-number-of-knight-moves](https://github.com/karthik4432n/Leetcode/tree/main/3996-even-number-of-knight-moves/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -178,6 +179,7 @@
 | [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/karthik4432n/Leetcode/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/karthik4432n/Leetcode/tree/main/3987-minimum-total-cost-to-process-all-elements/) | Medium |
 | [3996-even-number-of-knight-moves](https://github.com/karthik4432n/Leetcode/tree/main/3996-even-number-of-knight-moves/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -382,6 +384,7 @@
 | [3847-find-the-score-difference-in-a-game](https://github.com/karthik4432n/Leetcode/tree/main/3847-find-the-score-difference-in-a-game/) | Medium |
 | [3853-merge-close-characters](https://github.com/karthik4432n/Leetcode/tree/main/3853-merge-close-characters/) | Medium |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3987-minimum-total-cost-to-process-all-elements](https://github.com/karthik4432n/Leetcode/tree/main/3987-minimum-total-cost-to-process-all-elements/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
