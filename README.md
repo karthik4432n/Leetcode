@@ -418,6 +418,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -429,6 +430,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -441,6 +443,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
