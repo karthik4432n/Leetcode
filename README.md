@@ -171,6 +171,7 @@
 | [3870-count-commas-in-range](https://github.com/karthik4432n/Leetcode/tree/main/3870-count-commas-in-range/) | Easy |
 | [3871-count-commas-in-range-ii](https://github.com/karthik4432n/Leetcode/tree/main/3871-count-commas-in-range-ii/) | Medium |
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
+| [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -335,6 +336,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/karthik4432n/Leetcode/tree/main/3824-minimum-k-to-reduce-array-within-limit/) | Medium |
+| [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
