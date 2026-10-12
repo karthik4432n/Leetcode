@@ -176,6 +176,7 @@
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
 | [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/karthik4432n/Leetcode/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -233,6 +234,7 @@
 | [3884-first-matching-character-from-both-ends](https://github.com/karthik4432n/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3931-check-adjacent-digit-differences](https://github.com/karthik4432n/Leetcode/tree/main/3931-check-adjacent-digit-differences/) | Easy |
 | [3941-password-strength](https://github.com/karthik4432n/Leetcode/tree/main/3941-password-strength/) | Medium |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/karthik4432n/Leetcode/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
