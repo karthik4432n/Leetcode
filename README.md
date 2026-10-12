@@ -82,6 +82,7 @@
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/karthik4432n/Leetcode/tree/main/3987-minimum-total-cost-to-process-all-elements/) | Medium |
 | [3996-even-number-of-knight-moves](https://github.com/karthik4432n/Leetcode/tree/main/3996-even-number-of-knight-moves/) | Easy |
+| [4001-aggregate-two-time-series](https://github.com/karthik4432n/Leetcode/tree/main/4001-aggregate-two-time-series/) | Medium |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -284,6 +285,7 @@
 | [3884-first-matching-character-from-both-ends](https://github.com/karthik4432n/Leetcode/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3936-minimum-swaps-to-move-zeros-to-end](https://github.com/karthik4432n/Leetcode/tree/main/3936-minimum-swaps-to-move-zeros-to-end/) | Easy |
 | [3940-limit-occurrences-in-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
+| [4001-aggregate-two-time-series](https://github.com/karthik4432n/Leetcode/tree/main/4001-aggregate-two-time-series/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
