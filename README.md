@@ -150,6 +150,7 @@
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/karthik4432n/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/karthik4432n/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/karthik4432n/Leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/karthik4432n/Leetcode/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0206-reverse-linked-list](https://github.com/karthik4432n/Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
 ## Math
@@ -279,6 +280,7 @@
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0042-trapping-rain-water](https://github.com/karthik4432n/Leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/karthik4432n/Leetcode/tree/main/0075-sort-colors/) | Medium |
+| [0082-remove-duplicates-from-sorted-list-ii](https://github.com/karthik4432n/Leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
 | [0088-merge-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0125-valid-palindrome](https://github.com/karthik4432n/Leetcode/tree/main/0125-valid-palindrome/) | Easy |
 | [0189-rotate-array](https://github.com/karthik4432n/Leetcode/tree/main/0189-rotate-array/) | Medium |
