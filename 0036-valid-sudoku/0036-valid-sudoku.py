@@ -1,19 +1,18 @@
 class Solution:
     def isValidSudoku(self, board: List[List[str]]) -> bool:
-        r, c, b = set(), set(), set()
+        from collections import defaultdict
+        r, c, b = defaultdict(set), defaultdict(set), defaultdict(set)
 
         for i in range(9):
             for j in range(9):
-                v = board[i][j]
-                if v == '.':
+                x = board[i][j]
+                if x == '.':
                     continue
-
-                box = (i // 3, j // 3)
-                if (i, v) in r or (j, v) in c or (box, v) in b:
+                k = (i//3, j//3)
+                if x in r[i] or x in c[j] or x in b[k]:
                     return False
-
-                r.add((i, v))
-                c.add((j, v))
-                b.add((box, v))
+                r[i].add(x)
+                c[j].add(x)
+                b[k].add(x)
 
         return True
