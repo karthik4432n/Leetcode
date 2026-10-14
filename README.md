@@ -34,6 +34,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/karthik4432n/Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0283-move-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0283-move-zeroes/) | Easy |
+| [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/karthik4432n/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/karthik4432n/Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
@@ -385,6 +386,7 @@
 | [0048-rotate-image](https://github.com/karthik4432n/Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/karthik4432n/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
+| [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/karthik4432n/Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
@@ -501,6 +503,7 @@
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/karthik4432n/Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/karthik4432n/Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/karthik4432n/Leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -577,6 +580,7 @@
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
