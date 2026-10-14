@@ -38,6 +38,7 @@
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0454-4sum-ii](https://github.com/karthik4432n/Leetcode/tree/main/0454-4sum-ii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/karthik4432n/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/karthik4432n/Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/karthik4432n/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
@@ -128,6 +129,7 @@
 | [0424-longest-repeating-character-replacement](https://github.com/karthik4432n/Leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0454-4sum-ii](https://github.com/karthik4432n/Leetcode/tree/main/0454-4sum-ii/) | Medium |
+| [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/karthik4432n/Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0567-permutation-in-string](https://github.com/karthik4432n/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
@@ -175,6 +177,7 @@
 | [0231-power-of-two](https://github.com/karthik4432n/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0258-add-digits](https://github.com/karthik4432n/Leetcode/tree/main/0258-add-digits/) | Easy |
 | [0412-fizz-buzz](https://github.com/karthik4432n/Leetcode/tree/main/0412-fizz-buzz/) | Easy |
+| [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0728-self-dividing-numbers](https://github.com/karthik4432n/Leetcode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -510,6 +513,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/karthik4432n/Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/karthik4432n/Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/karthik4432n/Leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -622,4 +626,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+## Pigeonhole Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 <!---LeetCode Topics End-->
