@@ -46,6 +46,7 @@
 | [0682-baseball-game](https://github.com/karthik4432n/Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/karthik4432n/Leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/karthik4432n/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
@@ -274,6 +275,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/karthik4432n/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/karthik4432n/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0904-fruit-into-baskets](https://github.com/karthik4432n/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
@@ -385,6 +387,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik4432n/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0374-guess-number-higher-or-lower](https://github.com/karthik4432n/Leetcode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/karthik4432n/Leetcode/tree/main/3824-minimum-k-to-reduce-array-within-limit/) | Medium |
@@ -519,6 +522,7 @@
 | [0525-contiguous-array](https://github.com/karthik4432n/Leetcode/tree/main/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/karthik4432n/Leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [0724-find-pivot-index](https://github.com/karthik4432n/Leetcode/tree/main/0724-find-pivot-index/) | Easy |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/karthik4432n/Leetcode/tree/main/1109-corporate-flight-bookings/) | Medium |
@@ -600,6 +604,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 ## Ordered Set
 | Problem Name | Difficulty |
@@ -633,4 +638,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
+## Monotonic Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 <!---LeetCode Topics End-->
