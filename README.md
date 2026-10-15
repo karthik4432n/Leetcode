@@ -244,6 +244,7 @@
 | [0567-permutation-in-string](https://github.com/karthik4432n/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [0709-to-lower-case](https://github.com/karthik4432n/Leetcode/tree/main/0709-to-lower-case/) | Easy |
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
+| [0824-goat-latin](https://github.com/karthik4432n/Leetcode/tree/main/0824-goat-latin/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/karthik4432n/Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/karthik4432n/Leetcode/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
