@@ -65,6 +65,7 @@
 | [1920-build-array-from-permutation](https://github.com/karthik4432n/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/karthik4432n/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/karthik4432n/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/karthik4432n/Leetcode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
@@ -257,6 +258,7 @@
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/karthik4432n/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/karthik4432n/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2103-rings-and-rods](https://github.com/karthik4432n/Leetcode/tree/main/2103-rings-and-rods/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/karthik4432n/Leetcode/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
@@ -436,6 +438,7 @@
 | [0682-baseball-game](https://github.com/karthik4432n/Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/karthik4432n/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/karthik4432n/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
+| [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
