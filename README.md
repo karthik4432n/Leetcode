@@ -213,6 +213,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/karthik4432n/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/karthik4432n/Leetcode/tree/main/1523-count-odd-numbers-in-an-interval-range/) | Easy |
+| [2396-strictly-palindromic-number](https://github.com/karthik4432n/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [2769-find-the-maximum-achievable-number](https://github.com/karthik4432n/Leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/karthik4432n/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/karthik4432n/Leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
@@ -351,6 +352,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
+| [2396-strictly-palindromic-number](https://github.com/karthik4432n/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/karthik4432n/Leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -658,6 +660,7 @@
 ## Brainteaser
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [2396-strictly-palindromic-number](https://github.com/karthik4432n/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 ## Design
 | Problem Name | Difficulty |
