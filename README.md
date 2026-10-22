@@ -551,6 +551,7 @@
 | [0608-tree-node](https://github.com/karthik4432n/Leetcode/tree/main/0608-tree-node/) | Medium |
 | [1204-last-person-to-fit-in-the-bus](https://github.com/karthik4432n/Leetcode/tree/main/1204-last-person-to-fit-in-the-bus/) | Medium |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/karthik4432n/Leetcode/tree/main/1327-list-the-products-ordered-in-a-period/) | Easy |
+| [1407-top-travellers](https://github.com/karthik4432n/Leetcode/tree/main/1407-top-travellers/) | Easy |
 | [1661-average-time-of-process-per-machine](https://github.com/karthik4432n/Leetcode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
