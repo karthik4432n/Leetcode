@@ -36,6 +36,7 @@
 | [0283-move-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0414-third-maximum-number](https://github.com/karthik4432n/Leetcode/tree/main/0414-third-maximum-number/) | Easy |
 | [0454-4sum-ii](https://github.com/karthik4432n/Leetcode/tree/main/0454-4sum-ii/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/karthik4432n/Leetcode/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -361,6 +362,7 @@
 | [0088-merge-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0088-merge-sorted-array/) | Easy |
 | [0242-valid-anagram](https://github.com/karthik4432n/Leetcode/tree/main/0242-valid-anagram/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [0414-third-maximum-number](https://github.com/karthik4432n/Leetcode/tree/main/0414-third-maximum-number/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0645-set-mismatch](https://github.com/karthik4432n/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
