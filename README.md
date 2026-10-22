@@ -73,6 +73,7 @@
 | [2090-k-radius-subarray-averages](https://github.com/karthik4432n/Leetcode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
+| [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
@@ -349,6 +350,7 @@
 | [0844-backspace-string-compare](https://github.com/karthik4432n/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/karthik4432n/Leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
@@ -469,6 +471,7 @@
 | [1920-build-array-from-permutation](https://github.com/karthik4432n/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/karthik4432n/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3379-transformed-array](https://github.com/karthik4432n/Leetcode/tree/main/3379-transformed-array/) | Easy |
