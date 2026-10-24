@@ -56,6 +56,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0978-longest-turbulent-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/karthik4432n/Leetcode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [0997-find-the-town-judge](https://github.com/karthik4432n/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/karthik4432n/Leetcode/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
@@ -158,6 +159,7 @@
 | [0904-fruit-into-baskets](https://github.com/karthik4432n/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/karthik4432n/Leetcode/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [0974-subarray-sums-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
+| [0997-find-the-town-judge](https://github.com/karthik4432n/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/karthik4432n/Leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
@@ -687,6 +689,7 @@
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0997-find-the-town-judge](https://github.com/karthik4432n/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
