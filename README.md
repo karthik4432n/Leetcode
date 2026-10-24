@@ -121,6 +121,7 @@
 | [0682-baseball-game](https://github.com/karthik4432n/Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 | [0844-backspace-string-compare](https://github.com/karthik4432n/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/karthik4432n/Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 ## Monotonic Stack
@@ -525,6 +526,7 @@
 | [0110-balanced-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Depth-First Search
@@ -537,6 +539,7 @@
 | [0110-balanced-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Binary Tree
@@ -550,6 +553,7 @@
 | [0110-balanced-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0110-balanced-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
@@ -564,6 +568,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+| [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
