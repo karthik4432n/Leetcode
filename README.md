@@ -223,6 +223,7 @@
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3099-harshad-number](https://github.com/karthik4432n/Leetcode/tree/main/3099-harshad-number/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/karthik4432n/Leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
+| [3370-smallest-number-with-all-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/karthik4432n/Leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
@@ -503,6 +504,7 @@
 | [0231-power-of-two](https://github.com/karthik4432n/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0645-set-mismatch](https://github.com/karthik4432n/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
+| [3370-smallest-number-with-all-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3827-count-monobit-integers](https://github.com/karthik4432n/Leetcode/tree/main/3827-count-monobit-integers/) | Easy |
 ## Newton's Method
 | Problem Name | Difficulty |
