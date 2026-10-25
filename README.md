@@ -76,6 +76,7 @@
 | [2057-smallest-index-with-equal-value](https://github.com/karthik4432n/Leetcode/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/karthik4432n/Leetcode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
@@ -383,6 +384,7 @@
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [3810-minimum-operations-to-reach-target-array](https://github.com/karthik4432n/Leetcode/tree/main/3810-minimum-operations-to-reach-target-array/) | Medium |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/karthik4432n/Leetcode/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
@@ -401,6 +403,7 @@
 | [0645-set-mismatch](https://github.com/karthik4432n/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
+| [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/2231-largest-number-after-digit-swaps-by-parity/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/karthik4432n/Leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
