@@ -63,6 +63,7 @@
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/karthik4432n/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/karthik4432n/Leetcode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1480-running-sum-of-1d-array](https://github.com/karthik4432n/Leetcode/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [1652-defuse-the-bomb](https://github.com/karthik4432n/Leetcode/tree/main/1652-defuse-the-bomb/) | Easy |
 | [1672-richest-customer-wealth](https://github.com/karthik4432n/Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
@@ -166,6 +167,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0997-find-the-town-judge](https://github.com/karthik4432n/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/karthik4432n/Leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/karthik4432n/Leetcode/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
@@ -397,6 +399,7 @@
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0645-set-mismatch](https://github.com/karthik4432n/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/karthik4432n/Leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
