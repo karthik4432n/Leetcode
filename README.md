@@ -61,6 +61,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
 | [1109-corporate-flight-bookings](https://github.com/karthik4432n/Leetcode/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/karthik4432n/Leetcode/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/karthik4432n/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/karthik4432n/Leetcode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
@@ -168,6 +169,7 @@
 | [0974-subarray-sums-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0997-find-the-town-judge](https://github.com/karthik4432n/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/karthik4432n/Leetcode/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/karthik4432n/Leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
@@ -384,6 +386,7 @@
 | [0409-longest-palindrome](https://github.com/karthik4432n/Leetcode/tree/main/0409-longest-palindrome/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/karthik4432n/Leetcode/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
