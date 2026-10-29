@@ -83,6 +83,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
@@ -183,6 +184,7 @@
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/karthik4432n/Leetcode/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
+| [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/karthik4432n/Leetcode/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/karthik4432n/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
@@ -512,6 +514,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
+| [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3379-transformed-array](https://github.com/karthik4432n/Leetcode/tree/main/3379-transformed-array/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
