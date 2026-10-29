@@ -310,6 +310,7 @@
 | [2937-make-three-strings-equal](https://github.com/karthik4432n/Leetcode/tree/main/2937-make-three-strings-equal/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3110-score-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3110-score-of-a-string/) | Easy |
+| [3340-check-balanced-string](https://github.com/karthik4432n/Leetcode/tree/main/3340-check-balanced-string/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/karthik4432n/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/karthik4432n/Leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
