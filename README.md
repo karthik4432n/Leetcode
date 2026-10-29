@@ -83,6 +83,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/karthik4432n/Leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
@@ -531,6 +532,7 @@
 | [0645-set-mismatch](https://github.com/karthik4432n/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [1486-xor-operation-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
+| [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [3370-smallest-number-with-all-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3827-count-monobit-integers](https://github.com/karthik4432n/Leetcode/tree/main/3827-count-monobit-integers/) | Easy |
 ## Newton's Method
