@@ -326,6 +326,7 @@
 | [3110-score-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3110-score-of-a-string/) | Easy |
 | [3340-check-balanced-string](https://github.com/karthik4432n/Leetcode/tree/main/3340-check-balanced-string/) | Easy |
 | [3407-substring-matching-pattern](https://github.com/karthik4432n/Leetcode/tree/main/3407-substring-matching-pattern/) | Easy |
+| [3498-reverse-degree-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/karthik4432n/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/karthik4432n/Leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
@@ -534,6 +535,7 @@
 | [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3379-transformed-array](https://github.com/karthik4432n/Leetcode/tree/main/3379-transformed-array/) | Easy |
+| [3498-reverse-degree-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
