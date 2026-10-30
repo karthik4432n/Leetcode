@@ -83,6 +83,7 @@
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/karthik4432n/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
@@ -184,6 +185,7 @@
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/karthik4432n/Leetcode/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/karthik4432n/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/karthik4432n/Leetcode/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
