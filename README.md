@@ -49,6 +49,7 @@
 | [0682-baseball-game](https://github.com/karthik4432n/Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0724-find-pivot-index](https://github.com/karthik4432n/Leetcode/tree/main/0724-find-pivot-index/) | Easy |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/karthik4432n/Leetcode/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [0904-fruit-into-baskets](https://github.com/karthik4432n/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
@@ -400,6 +401,7 @@
 | [0409-longest-palindrome](https://github.com/karthik4432n/Leetcode/tree/main/0409-longest-palindrome/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/karthik4432n/Leetcode/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/karthik4432n/Leetcode/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
@@ -492,6 +494,7 @@
 | [0054-spiral-matrix](https://github.com/karthik4432n/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0073-set-matrix-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [0807-max-increase-to-keep-city-skyline](https://github.com/karthik4432n/Leetcode/tree/main/0807-max-increase-to-keep-city-skyline/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/karthik4432n/Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/karthik4432n/Leetcode/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
