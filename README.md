@@ -401,6 +401,7 @@
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/karthik4432n/Leetcode/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
@@ -502,6 +503,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0191-number-of-1-bits](https://github.com/karthik4432n/Leetcode/tree/main/0191-number-of-1-bits/) | Easy |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
+| [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -567,6 +569,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -581,6 +584,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -596,6 +600,7 @@
 | [0144-binary-tree-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -610,6 +615,7 @@
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
+| [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
 | ------- | ------- |
