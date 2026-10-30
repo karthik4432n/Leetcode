@@ -467,6 +467,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3407-substring-matching-pattern](https://github.com/karthik4432n/Leetcode/tree/main/3407-substring-matching-pattern/) | Easy |
 ## Z Algorithm
@@ -579,6 +580,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0654-maximum-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
@@ -595,6 +597,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
@@ -611,6 +614,7 @@
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0654-maximum-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
@@ -714,6 +718,7 @@
 ## Hash Function
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Directed Acyclic Graph
