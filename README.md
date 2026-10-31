@@ -253,6 +253,7 @@
 | [3370-smallest-number-with-all-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/karthik4432n/Leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3783-mirror-distance-of-an-integer](https://github.com/karthik4432n/Leetcode/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 | [3848-check-digitorial-permutation](https://github.com/karthik4432n/Leetcode/tree/main/3848-check-digitorial-permutation/) | Medium |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/karthik4432n/Leetcode/tree/main/3857-minimum-cost-to-split-into-ones/) | Medium |
