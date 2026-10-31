@@ -95,6 +95,7 @@
 | [3379-transformed-array](https://github.com/karthik4432n/Leetcode/tree/main/3379-transformed-array/) | Easy |
 | [3452-sum-of-good-numbers](https://github.com/karthik4432n/Leetcode/tree/main/3452-sum-of-good-numbers/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
+| [3668-restore-finishing-order](https://github.com/karthik4432n/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
@@ -194,6 +195,7 @@
 | [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/karthik4432n/Leetcode/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
+| [3668-restore-finishing-order](https://github.com/karthik4432n/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/karthik4432n/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3803-count-residue-prefixes](https://github.com/karthik4432n/Leetcode/tree/main/3803-count-residue-prefixes/) | Easy |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
