@@ -210,6 +210,7 @@
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/karthik4432n/Leetcode/tree/main/3890-integers-with-multiple-sum-of-two-cubes/) | Medium |
 | [3941-password-strength](https://github.com/karthik4432n/Leetcode/tree/main/3941-password-strength/) | Medium |
+| [3945-digit-frequency-score](https://github.com/karthik4432n/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -266,6 +267,7 @@
 | [3895-count-digit-appearances](https://github.com/karthik4432n/Leetcode/tree/main/3895-count-digit-appearances/) | Medium |
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
 | [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
+| [3945-digit-frequency-score](https://github.com/karthik4432n/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/karthik4432n/Leetcode/tree/main/3982-sum-of-integers-with-maximum-digit-range/) | Easy |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/karthik4432n/Leetcode/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/karthik4432n/Leetcode/tree/main/3987-minimum-total-cost-to-process-all-elements/) | Medium |
