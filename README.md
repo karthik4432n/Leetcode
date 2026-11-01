@@ -248,6 +248,7 @@
 | [1837-sum-of-digits-in-base-k](https://github.com/karthik4432n/Leetcode/tree/main/1837-sum-of-digits-in-base-k/) | Easy |
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/karthik4432n/Leetcode/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/karthik4432n/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
+| [2469-convert-the-temperature](https://github.com/karthik4432n/Leetcode/tree/main/2469-convert-the-temperature/) | Easy |
 | [2769-find-the-maximum-achievable-number](https://github.com/karthik4432n/Leetcode/tree/main/2769-find-the-maximum-achievable-number/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/karthik4432n/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/karthik4432n/Leetcode/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
