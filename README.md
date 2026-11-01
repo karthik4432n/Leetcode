@@ -104,6 +104,7 @@
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3668-restore-finishing-order](https://github.com/karthik4432n/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/karthik4432n/Leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
 | [3809-best-reachable-tower](https://github.com/karthik4432n/Leetcode/tree/main/3809-best-reachable-tower/) | Medium |
@@ -576,6 +577,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
+| [3701-compute-alternating-sum](https://github.com/karthik4432n/Leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
 | [3823-reverse-letters-then-special-characters-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3823-reverse-letters-then-special-characters-in-a-string/) | Easy |
 | [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/karthik4432n/Leetcode/tree/main/3838-weighted-word-mapping/) | Easy |
