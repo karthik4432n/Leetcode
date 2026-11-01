@@ -34,6 +34,7 @@
 | [0189-rotate-array](https://github.com/karthik4432n/Leetcode/tree/main/0189-rotate-array/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/karthik4432n/Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
+| [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0283-move-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0283-move-zeroes/) | Easy |
 | [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
@@ -380,6 +381,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/karthik4432n/Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/karthik4432n/Leetcode/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0424-longest-repeating-character-replacement](https://github.com/karthik4432n/Leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0567-permutation-in-string](https://github.com/karthik4432n/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
@@ -799,6 +801,7 @@
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/2231-largest-number-after-digit-swaps-by-parity/) | Easy |
@@ -841,10 +844,12 @@
 ## Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 ## Monotonic Queue
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 ## Doubly-Linked List
 | Problem Name | Difficulty |
@@ -858,4 +863,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+## Range Minimum/Maximum Query
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 <!---LeetCode Topics End-->
