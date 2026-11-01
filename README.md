@@ -346,6 +346,7 @@
 | [2942-find-words-containing-character](https://github.com/karthik4432n/Leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3110-score-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3110-score-of-a-string/) | Easy |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3340-check-balanced-string](https://github.com/karthik4432n/Leetcode/tree/main/3340-check-balanced-string/) | Easy |
 | [3407-substring-matching-pattern](https://github.com/karthik4432n/Leetcode/tree/main/3407-substring-matching-pattern/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -486,6 +487,7 @@
 | [0078-subsets](https://github.com/karthik4432n/Leetcode/tree/main/0078-subsets/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/karthik4432n/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 ## String Matching
 | Problem Name | Difficulty |
@@ -585,6 +587,7 @@
 | [1486-xor-operation-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
+| [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3370-smallest-number-with-all-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3827-count-monobit-integers](https://github.com/karthik4432n/Leetcode/tree/main/3827-count-monobit-integers/) | Easy |
