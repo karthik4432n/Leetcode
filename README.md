@@ -323,6 +323,7 @@
 | [0771-jewels-and-stones](https://github.com/karthik4432n/Leetcode/tree/main/0771-jewels-and-stones/) | Easy |
 | [0824-goat-latin](https://github.com/karthik4432n/Leetcode/tree/main/0824-goat-latin/) | Easy |
 | [0844-backspace-string-compare](https://github.com/karthik4432n/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/karthik4432n/Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1108-defanging-an-ip-address](https://github.com/karthik4432n/Leetcode/tree/main/1108-defanging-an-ip-address/) | Easy |
 | [1208-get-equal-substrings-within-budget](https://github.com/karthik4432n/Leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
@@ -615,6 +616,7 @@
 | [0654-maximum-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Depth-First Search
@@ -631,6 +633,7 @@
 | [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Binary Tree
@@ -649,6 +652,7 @@
 | [0654-maximum-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
+| [1028-recover-a-tree-from-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
