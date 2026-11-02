@@ -104,6 +104,7 @@
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/karthik4432n/Leetcode/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3379-transformed-array](https://github.com/karthik4432n/Leetcode/tree/main/3379-transformed-array/) | Easy |
 | [3452-sum-of-good-numbers](https://github.com/karthik4432n/Leetcode/tree/main/3452-sum-of-good-numbers/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/karthik4432n/Leetcode/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3668-restore-finishing-order](https://github.com/karthik4432n/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
@@ -486,6 +487,7 @@
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/2231-largest-number-after-digit-swaps-by-parity/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/karthik4432n/Leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -761,6 +763,7 @@
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/karthik4432n/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/karthik4432n/Leetcode/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
+| [3467-transform-array-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/karthik4432n/Leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3839-number-of-prefix-connected-groups](https://github.com/karthik4432n/Leetcode/tree/main/3839-number-of-prefix-connected-groups/) | Medium |
 | [3843-first-element-with-unique-frequency](https://github.com/karthik4432n/Leetcode/tree/main/3843-first-element-with-unique-frequency/) | Medium |
