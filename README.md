@@ -109,6 +109,7 @@
 | [3668-restore-finishing-order](https://github.com/karthik4432n/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/karthik4432n/Leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
+| [3731-find-missing-elements](https://github.com/karthik4432n/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
 | [3809-best-reachable-tower](https://github.com/karthik4432n/Leetcode/tree/main/3809-best-reachable-tower/) | Medium |
@@ -216,6 +217,7 @@
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/karthik4432n/Leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3668-restore-finishing-order](https://github.com/karthik4432n/Leetcode/tree/main/3668-restore-finishing-order/) | Easy |
+| [3731-find-missing-elements](https://github.com/karthik4432n/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/karthik4432n/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3803-count-residue-prefixes](https://github.com/karthik4432n/Leetcode/tree/main/3803-count-residue-prefixes/) | Easy |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
@@ -489,6 +491,7 @@
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [3467-transform-array-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/3467-transform-array-by-parity/) | Easy |
 | [3536-maximum-product-of-two-digits](https://github.com/karthik4432n/Leetcode/tree/main/3536-maximum-product-of-two-digits/) | Easy |
+| [3731-find-missing-elements](https://github.com/karthik4432n/Leetcode/tree/main/3731-find-missing-elements/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/karthik4432n/Leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
