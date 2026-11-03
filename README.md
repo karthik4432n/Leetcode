@@ -627,6 +627,7 @@
 | [1486-xor-operation-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/karthik4432n/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/karthik4432n/Leetcode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3370-smallest-number-with-all-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
