@@ -93,6 +93,7 @@
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/karthik4432n/Leetcode/tree/main/2391-minimum-amount-of-time-to-collect-garbage/) | Medium |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/karthik4432n/Leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/karthik4432n/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
@@ -376,6 +377,7 @@
 | [2125-number-of-laser-beams-in-a-bank](https://github.com/karthik4432n/Leetcode/tree/main/2125-number-of-laser-beams-in-a-bank/) | Medium |
 | [2375-construct-smallest-number-from-di-string](https://github.com/karthik4432n/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/karthik4432n/Leetcode/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/karthik4432n/Leetcode/tree/main/2391-minimum-amount-of-time-to-collect-garbage/) | Medium |
 | [2423-remove-letter-to-equalize-frequency](https://github.com/karthik4432n/Leetcode/tree/main/2423-remove-letter-to-equalize-frequency/) | Easy |
 | [2937-make-three-strings-equal](https://github.com/karthik4432n/Leetcode/tree/main/2937-make-three-strings-equal/) | Easy |
 | [2942-find-words-containing-character](https://github.com/karthik4432n/Leetcode/tree/main/2942-find-words-containing-character/) | Easy |
@@ -755,6 +757,7 @@
 | [1732-find-the-highest-altitude](https://github.com/karthik4432n/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/karthik4432n/Leetcode/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/karthik4432n/Leetcode/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
+| [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/karthik4432n/Leetcode/tree/main/2391-minimum-amount-of-time-to-collect-garbage/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
