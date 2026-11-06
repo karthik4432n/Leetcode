@@ -79,6 +79,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/karthik4432n/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1732-find-the-highest-altitude](https://github.com/karthik4432n/Leetcode/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/karthik4432n/Leetcode/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
+| [1816-truncate-sentence](https://github.com/karthik4432n/Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [1893-check-if-all-the-integers-in-a-range-are-covered](https://github.com/karthik4432n/Leetcode/tree/main/1893-check-if-all-the-integers-in-a-range-are-covered/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/karthik4432n/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
@@ -374,6 +375,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/karthik4432n/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
 | [1769-minimum-number-of-operations-to-move-all-balls-to-each-box](https://github.com/karthik4432n/Leetcode/tree/main/1769-minimum-number-of-operations-to-move-all-balls-to-each-box/) | Medium |
+| [1816-truncate-sentence](https://github.com/karthik4432n/Leetcode/tree/main/1816-truncate-sentence/) | Easy |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/karthik4432n/Leetcode/tree/main/1832-check-if-the-sentence-is-pangram/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/karthik4432n/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/karthik4432n/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
