@@ -611,6 +611,7 @@
 | [0682-baseball-game](https://github.com/karthik4432n/Leetcode/tree/main/0682-baseball-game/) | Easy |
 | [0844-backspace-string-compare](https://github.com/karthik4432n/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [1409-queries-on-a-permutation-with-key](https://github.com/karthik4432n/Leetcode/tree/main/1409-queries-on-a-permutation-with-key/) | Medium |
+| [1603-design-parking-system](https://github.com/karthik4432n/Leetcode/tree/main/1603-design-parking-system/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/karthik4432n/Leetcode/tree/main/1920-build-array-from-permutation/) | Easy |
 | [1929-concatenation-of-array](https://github.com/karthik4432n/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -794,6 +795,7 @@
 | [0383-ransom-note](https://github.com/karthik4432n/Leetcode/tree/main/0383-ransom-note/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/karthik4432n/Leetcode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/karthik4432n/Leetcode/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1603-design-parking-system](https://github.com/karthik4432n/Leetcode/tree/main/1603-design-parking-system/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/karthik4432n/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/karthik4432n/Leetcode/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2150-find-all-lonely-numbers-in-the-array/) | Medium |
@@ -858,6 +860,7 @@
 | ------- | ------- |
 | [0146-lru-cache](https://github.com/karthik4432n/Leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
+| [1603-design-parking-system](https://github.com/karthik4432n/Leetcode/tree/main/1603-design-parking-system/) | Easy |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
