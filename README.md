@@ -86,6 +86,7 @@
 | [1929-concatenation-of-array](https://github.com/karthik4432n/Leetcode/tree/main/1929-concatenation-of-array/) | Easy |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/karthik4432n/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/karthik4432n/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2057-smallest-index-with-equal-value](https://github.com/karthik4432n/Leetcode/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/karthik4432n/Leetcode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
@@ -487,6 +488,7 @@
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/karthik4432n/Leetcode/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1689-partitioning-into-minimum-number-of-deci-binary-numbers/) | Medium |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/karthik4432n/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/karthik4432n/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
@@ -507,6 +509,7 @@
 | [0645-set-mismatch](https://github.com/karthik4432n/Leetcode/tree/main/0645-set-mismatch/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/karthik4432n/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/karthik4432n/Leetcode/tree/main/2144-minimum-cost-of-buying-candies-with-discount/) | Easy |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/karthik4432n/Leetcode/tree/main/2231-largest-number-after-digit-swaps-by-parity/) | Easy |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
@@ -946,4 +949,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1409-queries-on-a-permutation-with-key](https://github.com/karthik4432n/Leetcode/tree/main/1409-queries-on-a-permutation-with-key/) | Medium |
+## Counting Sort
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/karthik4432n/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 <!---LeetCode Topics End-->
