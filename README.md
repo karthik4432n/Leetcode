@@ -101,6 +101,7 @@
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/karthik4432n/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
 | [2682-find-the-losers-of-the-circular-game](https://github.com/karthik4432n/Leetcode/tree/main/2682-find-the-losers-of-the-circular-game/) | Easy |
+| [2778-sum-of-squares-of-special-elements](https://github.com/karthik4432n/Leetcode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [2798-number-of-employees-who-met-the-target](https://github.com/karthik4432n/Leetcode/tree/main/2798-number-of-employees-who-met-the-target/) | Easy |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/karthik4432n/Leetcode/tree/main/2824-count-pairs-whose-sum-is-less-than-target/) | Easy |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
@@ -850,6 +851,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2778-sum-of-squares-of-special-elements](https://github.com/karthik4432n/Leetcode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
 | [3827-count-monobit-integers](https://github.com/karthik4432n/Leetcode/tree/main/3827-count-monobit-integers/) | Easy |
