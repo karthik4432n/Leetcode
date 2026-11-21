@@ -3,8 +3,8 @@
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0001-two-sum](https://github.com/karthik4432n/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/karthik4432n/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/karthik4432n/Leetcode/tree/main/0015-3sum/) | Medium |
@@ -19,6 +19,7 @@
 | [0049-group-anagrams](https://github.com/karthik4432n/Leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0054-spiral-matrix](https://github.com/karthik4432n/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
+| [0055-jump-game](https://github.com/karthik4432n/Leetcode/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/karthik4432n/Leetcode/tree/main/0066-plus-one/) | Easy |
 | [0073-set-matrix-zeroes](https://github.com/karthik4432n/Leetcode/tree/main/0073-set-matrix-zeroes/) | Medium |
 | [0075-sort-colors](https://github.com/karthik4432n/Leetcode/tree/main/0075-sort-colors/) | Medium |
@@ -155,8 +156,8 @@
 | [3996-even-number-of-knight-moves](https://github.com/karthik4432n/Leetcode/tree/main/3996-even-number-of-knight-moves/) | Easy |
 | [4001-aggregate-two-time-series](https://github.com/karthik4432n/Leetcode/tree/main/4001-aggregate-two-time-series/) | Medium |
 ## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0042-trapping-rain-water](https://github.com/karthik4432n/Leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0094-binary-tree-inorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
@@ -173,15 +174,15 @@
 | [2375-construct-smallest-number-from-di-string](https://github.com/karthik4432n/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 ## Monotonic Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0042-trapping-rain-water](https://github.com/karthik4432n/Leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0654-maximum-binary-tree/) | Medium |
 | [0739-daily-temperatures](https://github.com/karthik4432n/Leetcode/tree/main/0739-daily-temperatures/) | Medium |
 ## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0001-two-sum](https://github.com/karthik4432n/Leetcode/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/karthik4432n/Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/karthik4432n/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
@@ -251,8 +252,8 @@
 | [3941-password-strength](https://github.com/karthik4432n/Leetcode/tree/main/3941-password-strength/) | Medium |
 | [3945-digit-frequency-score](https://github.com/karthik4432n/Leetcode/tree/main/3945-digit-frequency-score/) | Easy |
 ## Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0002-add-two-numbers](https://github.com/karthik4432n/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/karthik4432n/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0082-remove-duplicates-from-sorted-list-ii](https://github.com/karthik4432n/Leetcode/tree/main/0082-remove-duplicates-from-sorted-list-ii/) | Medium |
@@ -262,8 +263,8 @@
 | [2181-merge-nodes-in-between-zeros](https://github.com/karthik4432n/Leetcode/tree/main/2181-merge-nodes-in-between-zeros/) | Medium |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/karthik4432n/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 ## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0002-add-two-numbers](https://github.com/karthik4432n/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/karthik4432n/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/karthik4432n/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
@@ -329,8 +330,8 @@
 | [3996-even-number-of-knight-moves](https://github.com/karthik4432n/Leetcode/tree/main/3996-even-number-of-knight-moves/) | Easy |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/karthik4432n/Leetcode/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Recursion
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0002-add-two-numbers](https://github.com/karthik4432n/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/karthik4432n/Leetcode/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0206-reverse-linked-list](https://github.com/karthik4432n/Leetcode/tree/main/0206-reverse-linked-list/) | Easy |
@@ -338,8 +339,8 @@
 | [0231-power-of-two](https://github.com/karthik4432n/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0273-integer-to-english-words](https://github.com/karthik4432n/Leetcode/tree/main/0273-integer-to-english-words/) | Hard |
 ## String
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/karthik4432n/Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0013-roman-to-integer](https://github.com/karthik4432n/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0020-valid-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
@@ -423,8 +424,8 @@
 | [3941-password-strength](https://github.com/karthik4432n/Leetcode/tree/main/3941-password-strength/) | Medium |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/karthik4432n/Leetcode/tree/main/3986-number-of-elapsed-seconds-between-two-times/) | Easy |
 ## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/karthik4432n/Leetcode/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0030-substring-with-concatenation-of-all-words](https://github.com/karthik4432n/Leetcode/tree/main/0030-substring-with-concatenation-of-all-words/) | Hard |
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
@@ -447,8 +448,8 @@
 | [2379-minimum-recolors-to-get-k-consecutive-black-blocks](https://github.com/karthik4432n/Leetcode/tree/main/2379-minimum-recolors-to-get-k-consecutive-black-blocks/) | Easy |
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/karthik4432n/Leetcode/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 ## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0011-container-with-most-water](https://github.com/karthik4432n/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/karthik4432n/Leetcode/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/karthik4432n/Leetcode/tree/main/0018-4sum/) | Medium |
@@ -484,9 +485,10 @@
 | [3940-limit-occurrences-in-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/3940-limit-occurrences-in-sorted-array/) | Easy |
 | [4001-aggregate-two-time-series](https://github.com/karthik4432n/Leetcode/tree/main/4001-aggregate-two-time-series/) | Medium |
 ## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0011-container-with-most-water](https://github.com/karthik4432n/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+| [0055-jump-game](https://github.com/karthik4432n/Leetcode/tree/master/0055-jump-game) |
 | [0135-candy](https://github.com/karthik4432n/Leetcode/tree/main/0135-candy/) | Hard |
 | [0409-longest-palindrome](https://github.com/karthik4432n/Leetcode/tree/main/0409-longest-palindrome/) | Easy |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0581-shortest-unsorted-continuous-subarray/) | Medium |
@@ -503,8 +505,8 @@
 | [3810-minimum-operations-to-reach-target-array](https://github.com/karthik4432n/Leetcode/tree/main/3810-minimum-operations-to-reach-target-array/) | Medium |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/karthik4432n/Leetcode/tree/main/4000-largest-integer-with-given-digit-sum/) | Easy |
 ## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0015-3sum](https://github.com/karthik4432n/Leetcode/tree/main/0015-3sum/) | Medium |
 | [0018-4sum](https://github.com/karthik4432n/Leetcode/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/karthik4432n/Leetcode/tree/main/0049-group-anagrams/) | Medium |
@@ -532,17 +534,18 @@
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/karthik4432n/Leetcode/tree/main/3890-integers-with-multiple-sum-of-two-cubes/) | Medium |
 ## Bracket Sequences
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0022-generate-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [1021-remove-outermost-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0042-trapping-rain-water](https://github.com/karthik4432n/Leetcode/tree/main/0042-trapping-rain-water/) | Hard |
 | [0053-maximum-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
+| [0055-jump-game](https://github.com/karthik4432n/Leetcode/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/karthik4432n/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 | [0152-maximum-product-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0392-is-subsequence](https://github.com/karthik4432n/Leetcode/tree/main/0392-is-subsequence/) | Easy |
@@ -550,8 +553,8 @@
 | [0978-longest-turbulent-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0978-longest-turbulent-subarray/) | Medium |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/karthik4432n/Leetcode/tree/main/3857-minimum-cost-to-split-into-ones/) | Medium |
 ## Backtracking
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0022-generate-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
 | [0078-subsets](https://github.com/karthik4432n/Leetcode/tree/main/0078-subsets/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
@@ -559,27 +562,27 @@
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 ## String Matching
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3407-substring-matching-pattern](https://github.com/karthik4432n/Leetcode/tree/main/3407-substring-matching-pattern/) | Easy |
 ## Z Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 ## Knuth–Morris–Pratt Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 ## Boyer–Moore String-Search Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 ## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0035-search-insert-position](https://github.com/karthik4432n/Leetcode/tree/main/0035-search-insert-position/) | Easy |
 | [0069-sqrtx](https://github.com/karthik4432n/Leetcode/tree/main/0069-sqrtx/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/karthik4432n/Leetcode/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
@@ -592,8 +595,8 @@
 | [3824-minimum-k-to-reduce-array-within-limit](https://github.com/karthik4432n/Leetcode/tree/main/3824-minimum-k-to-reduce-array-within-limit/) | Medium |
 | [3932-count-k-th-roots-in-a-range](https://github.com/karthik4432n/Leetcode/tree/main/3932-count-k-th-roots-in-a-range/) | Medium |
 ## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0036-valid-sudoku](https://github.com/karthik4432n/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0048-rotate-image](https://github.com/karthik4432n/Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0054-spiral-matrix](https://github.com/karthik4432n/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
@@ -607,8 +610,8 @@
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Divide and Conquer
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0053-maximum-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0191-number-of-1-bits](https://github.com/karthik4432n/Leetcode/tree/main/0191-number-of-1-bits/) | Easy |
@@ -616,8 +619,8 @@
 | [0654-maximum-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0654-maximum-binary-tree/) | Medium |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0054-spiral-matrix](https://github.com/karthik4432n/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0067-add-binary](https://github.com/karthik4432n/Leetcode/tree/main/0067-add-binary/) | Easy |
 | [0258-add-digits](https://github.com/karthik4432n/Leetcode/tree/main/0258-add-digits/) | Easy |
@@ -650,8 +653,8 @@
 | [3925-concatenate-array-with-reverse](https://github.com/karthik4432n/Leetcode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 | [3987-minimum-total-cost-to-process-all-elements](https://github.com/karthik4432n/Leetcode/tree/main/3987-minimum-total-cost-to-process-all-elements/) | Medium |
 ## Bit Manipulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0067-add-binary](https://github.com/karthik4432n/Leetcode/tree/main/0067-add-binary/) | Easy |
 | [0078-subsets](https://github.com/karthik4432n/Leetcode/tree/main/0078-subsets/) | Medium |
 | [0136-single-number](https://github.com/karthik4432n/Leetcode/tree/main/0136-single-number/) | Easy |
@@ -671,16 +674,16 @@
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3827-count-monobit-integers](https://github.com/karthik4432n/Leetcode/tree/main/3827-count-monobit-integers/) | Easy |
 ## Newton's Method
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0069-sqrtx](https://github.com/karthik4432n/Leetcode/tree/main/0069-sqrtx/) | Easy |
 ## Memoization
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0070-climbing-stairs](https://github.com/karthik4432n/Leetcode/tree/main/0070-climbing-stairs/) | Easy |
 ## Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/karthik4432n/Leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/karthik4432n/Leetcode/tree/main/0101-symmetric-tree/) | Easy |
@@ -699,8 +702,8 @@
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Depth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/karthik4432n/Leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/karthik4432n/Leetcode/tree/main/0101-symmetric-tree/) | Easy |
@@ -717,8 +720,8 @@
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Binary Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0100-same-tree](https://github.com/karthik4432n/Leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/karthik4432n/Leetcode/tree/main/0101-symmetric-tree/) | Easy |
@@ -737,27 +740,27 @@
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0100-same-tree](https://github.com/karthik4432n/Leetcode/tree/main/0100-same-tree/) | Easy |
 | [0101-symmetric-tree](https://github.com/karthik4432n/Leetcode/tree/main/0101-symmetric-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/karthik4432n/Leetcode/tree/main/0112-path-sum/) | Easy |
 ## Binary Search Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0897-increasing-order-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/0897-increasing-order-search-tree/) | Easy |
 | [0938-range-sum-of-bst](https://github.com/karthik4432n/Leetcode/tree/main/0938-range-sum-of-bst/) | Easy |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
 ## Union-Find
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0128-longest-consecutive-sequence](https://github.com/karthik4432n/Leetcode/tree/main/0128-longest-consecutive-sequence/) | Medium |
 ## Database
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0175-combine-two-tables](https://github.com/karthik4432n/Leetcode/tree/main/0175-combine-two-tables/) | Easy |
 | [0176-second-highest-salary](https://github.com/karthik4432n/Leetcode/tree/main/0176-second-highest-salary/) | Medium |
 | [0178-rank-scores](https://github.com/karthik4432n/Leetcode/tree/main/0178-rank-scores/) | Medium |
@@ -770,8 +773,8 @@
 | [1661-average-time-of-process-per-machine](https://github.com/karthik4432n/Leetcode/tree/main/1661-average-time-of-process-per-machine/) | Easy |
 | [3475-dna-pattern-recognition](https://github.com/karthik4432n/Leetcode/tree/main/3475-dna-pattern-recognition/) | Medium |
 ## Prefix Sum
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/karthik4432n/Leetcode/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
@@ -793,20 +796,20 @@
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/karthik4432n/Leetcode/tree/main/2391-minimum-amount-of-time-to-collect-garbage/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 ## Number Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0258-add-digits](https://github.com/karthik4432n/Leetcode/tree/main/0258-add-digits/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/karthik4432n/Leetcode/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/karthik4432n/Leetcode/tree/main/2807-insert-greatest-common-divisors-in-linked-list/) | Medium |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/karthik4432n/Leetcode/tree/main/3658-gcd-of-odd-and-even-sums/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/karthik4432n/Leetcode/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Interactive
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0374-guess-number-higher-or-lower](https://github.com/karthik4432n/Leetcode/tree/main/0374-guess-number-higher-or-lower/) | Easy |
 ## Counting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0383-ransom-note](https://github.com/karthik4432n/Leetcode/tree/main/0383-ransom-note/) | Easy |
 | [1221-split-a-string-in-balanced-strings](https://github.com/karthik4432n/Leetcode/tree/main/1221-split-a-string-in-balanced-strings/) | Easy |
@@ -825,41 +828,41 @@
 | [3866-first-unique-even-element](https://github.com/karthik4432n/Leetcode/tree/main/3866-first-unique-even-element/) | Easy |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/karthik4432n/Leetcode/tree/main/3890-integers-with-multiple-sum-of-two-cubes/) | Medium |
 ## Minimax
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 ## Game Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 ## Zero-Sum Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 ## Rolling Hash
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Hash Function
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0572-subtree-of-another-tree](https://github.com/karthik4432n/Leetcode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 ## Directed Acyclic Graph
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1461-check-if-a-string-contains-all-binary-codes-of-size-k](https://github.com/karthik4432n/Leetcode/tree/main/1461-check-if-a-string-contains-all-binary-codes-of-size-k/) | Medium |
 ## Trie
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 ## Enumeration
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/karthik4432n/Leetcode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
@@ -868,20 +871,20 @@
 | [3833-count-dominant-indices](https://github.com/karthik4432n/Leetcode/tree/main/3833-count-dominant-indices/) | Easy |
 | [3890-integers-with-multiple-sum-of-two-cubes](https://github.com/karthik4432n/Leetcode/tree/main/3890-integers-with-multiple-sum-of-two-cubes/) | Medium |
 ## Brainteaser
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2396-strictly-palindromic-number](https://github.com/karthik4432n/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 ## Design
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0146-lru-cache](https://github.com/karthik4432n/Leetcode/tree/main/0146-lru-cache/) | Medium |
 | [0304-range-sum-query-2d-immutable](https://github.com/karthik4432n/Leetcode/tree/main/0304-range-sum-query-2d-immutable/) | Medium |
 | [1603-design-parking-system](https://github.com/karthik4432n/Leetcode/tree/main/1603-design-parking-system/) | Easy |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 ## Heap (Priority Queue)
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
@@ -890,80 +893,80 @@
 | [3318-find-x-sum-of-all-k-long-subarrays-i](https://github.com/karthik4432n/Leetcode/tree/main/3318-find-x-sum-of-all-k-long-subarrays-i/) | Easy |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 ## Ordered Set
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3885-design-event-manager](https://github.com/karthik4432n/Leetcode/tree/main/3885-design-event-manager/) | Medium |
 ## Graph Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0997-find-the-town-judge](https://github.com/karthik4432n/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/karthik4432n/Leetcode/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
 ## Geometry
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [3899-angles-of-a-triangle](https://github.com/karthik4432n/Leetcode/tree/main/3899-angles-of-a-triangle/) | Medium |
 ## Quicksort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0075-sort-colors](https://github.com/karthik4432n/Leetcode/tree/main/0075-sort-colors/) | Medium |
 ## Bubble Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0075-sort-colors](https://github.com/karthik4432n/Leetcode/tree/main/0075-sort-colors/) | Medium |
 ## Bucket Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Quickselect
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0347-top-k-frequent-elements](https://github.com/karthik4432n/Leetcode/tree/main/0347-top-k-frequent-elements/) | Medium |
 ## Pigeonhole Principle
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
 ## Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 ## Monotonic Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 | [0862-shortest-subarray-with-sum-at-least-k](https://github.com/karthik4432n/Leetcode/tree/main/0862-shortest-subarray-with-sum-at-least-k/) | Hard |
 ## Doubly-Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0146-lru-cache](https://github.com/karthik4432n/Leetcode/tree/main/0146-lru-cache/) | Medium |
 ## Cartesian Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0654-maximum-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/0654-maximum-binary-tree/) | Medium |
 ## Combinatorics
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Range Minimum/Maximum Query
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0239-sliding-window-maximum](https://github.com/karthik4432n/Leetcode/tree/main/0239-sliding-window-maximum/) | Hard |
 ## Binary Indexed Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1409-queries-on-a-permutation-with-key](https://github.com/karthik4432n/Leetcode/tree/main/1409-queries-on-a-permutation-with-key/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/karthik4432n/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Segment Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/karthik4432n/Leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 ## Sqrt Decomposition
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1409-queries-on-a-permutation-with-key](https://github.com/karthik4432n/Leetcode/tree/main/1409-queries-on-a-permutation-with-key/) | Medium |
 ## Counting Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/karthik4432n/Leetcode/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/karthik4432n/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
 <!---LeetCode Topics End-->
