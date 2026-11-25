@@ -116,6 +116,7 @@
 | [2942-find-words-containing-character](https://github.com/karthik4432n/Leetcode/tree/main/2942-find-words-containing-character/) | Easy |
 | [2946-matrix-similarity-after-cyclic-shifts](https://github.com/karthik4432n/Leetcode/tree/main/2946-matrix-similarity-after-cyclic-shifts/) | Easy |
 | [3042-count-prefix-and-suffix-pairs-i](https://github.com/karthik4432n/Leetcode/tree/main/3042-count-prefix-and-suffix-pairs-i/) | Easy |
+| [3065-minimum-operations-to-exceed-threshold-value-i](https://github.com/karthik4432n/Leetcode/tree/master/3065-minimum-operations-to-exceed-threshold-value-i) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/karthik4432n/Leetcode/tree/main/3190-find-minimum-operations-to-make-all-elements-divisible-by-three/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/karthik4432n/Leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/karthik4432n/Leetcode/tree/main/3300-minimum-element-after-replacement-with-digit-sum/) | Easy |
