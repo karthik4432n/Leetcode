@@ -94,6 +94,7 @@
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/karthik4432n/Leetcode/tree/main/1967-number-of-strings-that-appear-as-substrings-in-word/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/karthik4432n/Leetcode/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/karthik4432n/Leetcode/tree/main/2037-minimum-number-of-moves-to-seat-everyone/) | Easy |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/karthik4432n/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2057-smallest-index-with-equal-value](https://github.com/karthik4432n/Leetcode/tree/main/2057-smallest-index-with-equal-value/) | Easy |
 | [2090-k-radius-subarray-averages](https://github.com/karthik4432n/Leetcode/tree/main/2090-k-radius-subarray-averages/) | Medium |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
@@ -569,6 +570,7 @@
 | [0078-subsets](https://github.com/karthik4432n/Leetcode/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/karthik4432n/Leetcode/tree/master/0090-subsets-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/karthik4432n/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/karthik4432n/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
@@ -681,6 +683,7 @@
 | [1684-count-the-number-of-consistent-strings](https://github.com/karthik4432n/Leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1720-decode-xored-array](https://github.com/karthik4432n/Leetcode/tree/main/1720-decode-xored-array/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/karthik4432n/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/karthik4432n/Leetcode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
@@ -881,6 +884,7 @@
 |  |
 | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
+| [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/karthik4432n/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/karthik4432n/Leetcode/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3799-word-squares-ii](https://github.com/karthik4432n/Leetcode/tree/main/3799-word-squares-ii/) | Medium |
 | [3804-number-of-centered-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/3804-number-of-centered-subarrays/) | Medium |
