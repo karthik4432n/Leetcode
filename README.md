@@ -718,6 +718,7 @@
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/karthik4432n/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Depth-First Search
 |  |
@@ -737,6 +738,7 @@
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/karthik4432n/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Binary Tree
 |  |
@@ -758,6 +760,7 @@
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/karthik4432n/Leetcode/tree/main/1022-sum-of-root-to-leaf-binary-numbers/) | Easy |
 | [1028-recover-a-tree-from-preorder-traversal](https://github.com/karthik4432n/Leetcode/tree/main/1028-recover-a-tree-from-preorder-traversal/) | Hard |
 | [1382-balance-a-binary-search-tree](https://github.com/karthik4432n/Leetcode/tree/main/1382-balance-a-binary-search-tree/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/karthik4432n/Leetcode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/karthik4432n/Leetcode/tree/main/3997-count-dominant-nodes-in-a-binary-tree/) | Medium |
 ## Breadth-First Search
 |  |
