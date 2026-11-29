@@ -274,6 +274,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/karthik4432n/Leetcode/tree/main/0002-add-two-numbers/) | Medium |
+| [0007-reverse-integer](https://github.com/karthik4432n/Leetcode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/karthik4432n/Leetcode/tree/main/0009-palindrome-number/) | Easy |
 | [0013-roman-to-integer](https://github.com/karthik4432n/Leetcode/tree/main/0013-roman-to-integer/) | Easy |
 | [0048-rotate-image](https://github.com/karthik4432n/Leetcode/tree/main/0048-rotate-image/) | Medium |
