@@ -182,6 +182,7 @@
 | [1021-remove-outermost-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/karthik4432n/Leetcode/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [2375-construct-smallest-number-from-di-string](https://github.com/karthik4432n/Leetcode/tree/main/2375-construct-smallest-number-from-di-string/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/karthik4432n/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3834-merge-adjacent-equal-elements](https://github.com/karthik4432n/Leetcode/tree/main/3834-merge-adjacent-equal-elements/) | Medium |
 ## Monotonic Stack
 |  |
@@ -422,6 +423,7 @@
 | [3407-substring-matching-pattern](https://github.com/karthik4432n/Leetcode/tree/main/3407-substring-matching-pattern/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/karthik4432n/Leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/karthik4432n/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/karthik4432n/Leetcode/tree/main/3760-maximum-substrings-with-distinct-start/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/karthik4432n/Leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
@@ -660,6 +662,7 @@
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/karthik4432n/Leetcode/tree/master/3264-final-array-state-after-k-multiplication-operations-i) |
 | [3379-transformed-array](https://github.com/karthik4432n/Leetcode/tree/main/3379-transformed-array/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/karthik4432n/Leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/karthik4432n/Leetcode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3597-partition-string](https://github.com/karthik4432n/Leetcode/tree/main/3597-partition-string/) | Medium |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3701-compute-alternating-sum](https://github.com/karthik4432n/Leetcode/tree/main/3701-compute-alternating-sum/) | Easy |
