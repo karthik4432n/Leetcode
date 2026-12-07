@@ -67,6 +67,7 @@
 | [0989-add-to-array-form-of-integer](https://github.com/karthik4432n/Leetcode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [0997-find-the-town-judge](https://github.com/karthik4432n/Leetcode/tree/main/0997-find-the-town-judge/) | Easy |
 | [1004-max-consecutive-ones-iii](https://github.com/karthik4432n/Leetcode/tree/main/1004-max-consecutive-ones-iii/) | Medium |
+| [1089-duplicate-zeros](https://github.com/karthik4432n/Leetcode/tree/master/1089-duplicate-zeros) |
 | [1109-corporate-flight-bookings](https://github.com/karthik4432n/Leetcode/tree/main/1109-corporate-flight-bookings/) | Medium |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/karthik4432n/Leetcode/tree/main/1282-group-the-people-given-the-group-size-they-belong-to/) | Medium |
@@ -489,6 +490,7 @@
 | [0763-partition-labels](https://github.com/karthik4432n/Leetcode/tree/main/0763-partition-labels/) | Medium |
 | [0844-backspace-string-compare](https://github.com/karthik4432n/Leetcode/tree/main/0844-backspace-string-compare/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/karthik4432n/Leetcode/tree/main/0977-squares-of-a-sorted-array/) | Easy |
+| [1089-duplicate-zeros](https://github.com/karthik4432n/Leetcode/tree/master/1089-duplicate-zeros) |
 | [2108-find-first-palindromic-string-in-the-array](https://github.com/karthik4432n/Leetcode/tree/main/2108-find-first-palindromic-string-in-the-array/) | Easy |
 | [2161-partition-array-according-to-given-pivot](https://github.com/karthik4432n/Leetcode/tree/main/2161-partition-array-according-to-given-pivot/) | Medium |
 | [2396-strictly-palindromic-number](https://github.com/karthik4432n/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
