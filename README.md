@@ -300,6 +300,7 @@
 | [0258-add-digits](https://github.com/karthik4432n/Leetcode/tree/main/0258-add-digits/) | Easy |
 | [0268-missing-number](https://github.com/karthik4432n/Leetcode/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/karthik4432n/Leetcode/tree/main/0273-integer-to-english-words/) | Hard |
+| [0326-power-of-three](https://github.com/karthik4432n/Leetcode/tree/master/0326-power-of-three) |
 | [0412-fizz-buzz](https://github.com/karthik4432n/Leetcode/tree/main/0412-fizz-buzz/) | Easy |
 | [0509-fibonacci-number](https://github.com/karthik4432n/Leetcode/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/karthik4432n/Leetcode/tree/main/0523-continuous-subarray-sum/) | Medium |
@@ -362,6 +363,7 @@
 | [0224-basic-calculator](https://github.com/karthik4432n/Leetcode/tree/main/0224-basic-calculator/) | Hard |
 | [0231-power-of-two](https://github.com/karthik4432n/Leetcode/tree/main/0231-power-of-two/) | Easy |
 | [0273-integer-to-english-words](https://github.com/karthik4432n/Leetcode/tree/main/0273-integer-to-english-words/) | Hard |
+| [0326-power-of-three](https://github.com/karthik4432n/Leetcode/tree/master/0326-power-of-three) |
 | [0509-fibonacci-number](https://github.com/karthik4432n/Leetcode/tree/master/0509-fibonacci-number) |
 ## String
 |  |
