@@ -113,6 +113,7 @@
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/karthik4432n/Leetcode/tree/main/2357-make-array-zero-by-subtracting-equal-amounts/) | Easy |
 | [2373-largest-local-values-in-a-matrix](https://github.com/karthik4432n/Leetcode/tree/main/2373-largest-local-values-in-a-matrix/) | Easy |
 | [2391-minimum-amount-of-time-to-collect-garbage](https://github.com/karthik4432n/Leetcode/tree/main/2391-minimum-amount-of-time-to-collect-garbage/) | Medium |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/karthik4432n/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/karthik4432n/Leetcode/tree/main/2545-sort-the-students-by-their-kth-score/) | Medium |
 | [2574-left-and-right-sum-differences](https://github.com/karthik4432n/Leetcode/tree/main/2574-left-and-right-sum-differences/) | Easy |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/karthik4432n/Leetcode/tree/main/2610-convert-an-array-into-a-2d-array-with-conditions/) | Medium |
@@ -731,6 +732,7 @@
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2044-count-number-of-maximum-bitwise-or-subsets](https://github.com/karthik4432n/Leetcode/tree/master/2044-count-number-of-maximum-bitwise-or-subsets) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/karthik4432n/Leetcode/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
+| [2433-find-the-original-array-of-prefix-xor](https://github.com/karthik4432n/Leetcode/tree/master/2433-find-the-original-array-of-prefix-xor) |
 | [2859-sum-of-values-at-indices-with-k-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/2859-sum-of-values-at-indices-with-k-set-bits/) | Easy |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/karthik4432n/Leetcode/tree/main/3211-generate-binary-strings-without-adjacent-zeros/) | Medium |
 | [3370-smallest-number-with-all-set-bits](https://github.com/karthik4432n/Leetcode/tree/main/3370-smallest-number-with-all-set-bits/) | Easy |
