@@ -15,6 +15,7 @@
 | [0036-valid-sudoku](https://github.com/karthik4432n/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0041-first-missing-positive](https://github.com/karthik4432n/Leetcode/tree/main/0041-first-missing-positive/) | Hard |
 | [0042-trapping-rain-water](https://github.com/karthik4432n/Leetcode/tree/main/0042-trapping-rain-water/) | Hard |
+| [0046-permutations](https://github.com/karthik4432n/Leetcode/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/karthik4432n/Leetcode/tree/main/0048-rotate-image/) | Medium |
 | [0049-group-anagrams](https://github.com/karthik4432n/Leetcode/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0053-maximum-subarray/) | Medium |
@@ -606,6 +607,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/karthik4432n/Leetcode/tree/main/0022-generate-parentheses/) | Medium |
+| [0046-permutations](https://github.com/karthik4432n/Leetcode/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/karthik4432n/Leetcode/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/karthik4432n/Leetcode/tree/master/0090-subsets-ii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/karthik4432n/Leetcode/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
