@@ -411,6 +411,7 @@
 | [0415-add-strings](https://github.com/karthik4432n/Leetcode/tree/master/0415-add-strings) |
 | [0424-longest-repeating-character-replacement](https://github.com/karthik4432n/Leetcode/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/karthik4432n/Leetcode/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
+| [0520-detect-capital](https://github.com/karthik4432n/Leetcode/tree/master/0520-detect-capital) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/karthik4432n/Leetcode/tree/main/0557-reverse-words-in-a-string-iii/) | Easy |
 | [0567-permutation-in-string](https://github.com/karthik4432n/Leetcode/tree/main/0567-permutation-in-string/) | Medium |
 | [0709-to-lower-case](https://github.com/karthik4432n/Leetcode/tree/main/0709-to-lower-case/) | Easy |
