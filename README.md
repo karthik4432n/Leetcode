@@ -325,6 +325,7 @@
 | [0728-self-dividing-numbers](https://github.com/karthik4432n/Leetcode/tree/main/0728-self-dividing-numbers/) | Easy |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/karthik4432n/Leetcode/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [1025-divisor-game](https://github.com/karthik4432n/Leetcode/tree/master/1025-divisor-game) |
 | [1248-count-number-of-nice-subarrays](https://github.com/karthik4432n/Leetcode/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/karthik4432n/Leetcode/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1486-xor-operation-in-an-array](https://github.com/karthik4432n/Leetcode/tree/main/1486-xor-operation-in-an-array/) | Easy |
@@ -618,6 +619,7 @@
 | [0509-fibonacci-number](https://github.com/karthik4432n/Leetcode/tree/master/0509-fibonacci-number) |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
 | [0978-longest-turbulent-subarray](https://github.com/karthik4432n/Leetcode/tree/main/0978-longest-turbulent-subarray/) | Medium |
+| [1025-divisor-game](https://github.com/karthik4432n/Leetcode/tree/master/1025-divisor-game) |
 | [3857-minimum-cost-to-split-into-ones](https://github.com/karthik4432n/Leetcode/tree/main/3857-minimum-cost-to-split-into-ones/) | Medium |
 ## Backtracking
 |  |
@@ -938,6 +940,7 @@
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/karthik4432n/Leetcode/tree/main/0877-stone-game/) | Medium |
+| [1025-divisor-game](https://github.com/karthik4432n/Leetcode/tree/master/1025-divisor-game) |
 | [1561-maximum-number-of-coins-you-can-get](https://github.com/karthik4432n/Leetcode/tree/master/1561-maximum-number-of-coins-you-can-get) |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 ## Zero-Sum Game
@@ -981,6 +984,7 @@
 ## Brainteaser
 |  |
 | ------- |
+| [1025-divisor-game](https://github.com/karthik4432n/Leetcode/tree/master/1025-divisor-game) |
 | [2396-strictly-palindromic-number](https://github.com/karthik4432n/Leetcode/tree/main/2396-strictly-palindromic-number/) | Medium |
 | [3828-final-element-after-subarray-deletions](https://github.com/karthik4432n/Leetcode/tree/main/3828-final-element-after-subarray-deletions/) | Medium |
 ## Design
@@ -1089,4 +1093,8 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/karthik4432n/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0202-happy-number](https://github.com/karthik4432n/Leetcode/tree/master/0202-happy-number) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/karthik4432n/Leetcode/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
